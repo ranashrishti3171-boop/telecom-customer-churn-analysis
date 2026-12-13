@@ -1,118 +1,122 @@
-📊 Telecom Customer Churn & Revenue Retention Analysis
+# 📊 Telecom Customer Churn & Revenue Retention Analysis
 
-👩‍💻 About Me
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Analysis-blue?logo=python" />
+  <img src="https://img.shields.io/badge/MySQL-SQL-orange?logo=mysql" />
+  <img src="https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi" />
+</p>
 
-Shrishti Rana — Aspiring Data Analyst
-🔗 LinkedIn: linkedin.com/in/shrishti-rana-58517b2a7
+## 👩‍💻 About Me
+**Shrishti Rana** | Aspiring Data Analyst
 
-📊 Project Overview
+🔗 [LinkedIn](https://www.linkedin.com/in/shrishti-rana-58517b2a7/) | [GitHub](https://github.com/ranashrishti3171-boop)
 
-This project analyzes telecom customer subscription, service usage, and billing data to understand customer churn behaviour, revenue at risk, contract performance, payment method impact, and tenure retention trends.
-The project uses Python, MySQL, and Power BI to perform data cleaning, feature engineering, exploratory data analysis (EDA), SQL-based business querying, and interactive executive dashboard visualization.
+## 📌 Project Overview
 
-🎯 Objectives
+An end-to-end data analytics project focused on analyzing telecom customer churn, identifying revenue loss, and understanding customer retention patterns using **Python, MySQL, and Power BI**.
 
-• Analyze overall customer churn rate and monthly recurring revenue (MRR) lost
-• Understand customer churn behaviour across contract types and tenure cohorts
-• Identify high-value, at-risk customers for targeted retention campaigns
-• Analyze internet service types and add-on service impact on retention
-• Evaluate payment method and billing preference patterns
-• Build an interactive Power BI dashboard with custom DAX measures
+## 🎯 Objectives
 
-📁 Project Structure
+- Analyze customer churn rate and monthly revenue loss.
+- Identify churn patterns across contracts and tenure groups.
+- Evaluate payment methods and internet services impact on churn.
+- Identify high-value customers at risk of churning.
+- Build an interactive Power BI dashboard.
 
-Show Code
-Download diagram SVG
+## 📁 Project Structure
 
-📌 Dataset
+```text
+telecom-customer-churn-analysis/
+│
+├── dataset/
+├── python/
+├── sql/
+├── powerbi/
+├── images/
+│   └── telecom_churn_dashboard.png
+│
+└── README.md
+```
 
-The dataset contains 7,043 telecom customer records across 21 original fields (plus engineered features) and includes:
-• customerID — Unique customer identifier
-• gender, SeniorCitizen, Partner, Dependents — Customer demographics
-• tenure & Tenure_Group — Months with the company and engineered tenure cohorts
-• PhoneService, MultipleLines, InternetService — Core telecom subscriptions
-• OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies — Add-on services (Total_Services count)
-• Contract, PaperlessBilling, PaymentMethod — Billing and contract details
-• MonthlyCharges, TotalCharges — Customer billing amounts
-• Churn & Churn_Flag — Target churn indicator
+## 📊 Dataset
 
-🛠️ Tools & Technologies
+- **7,043** customer records
+- **21** original columns
+- Customer demographics, tenure, services, contracts, billing, and churn information.
+- Additional engineered features: `Churn_Flag`, `Tenure_Group`, and `Total_Services`.
 
-Tool	Purpose
-Python
-	Data cleaning, feature engineering, and exploratory analysis
-Pandas & NumPy
-	Data manipulation, type conversion, and missing value handling
-Matplotlib & Seaborn
-	Statistical EDA visualizations and distribution plots
-MySQL
-	Relational database querying, cohort segmentation, and KPI views
-Power BI
-	Interactive executive dashboard and DAX measures
+## 🛠️ Tools & Technologies
 
+| Tool | Purpose |
+|---|---|
+| Python | Data cleaning & EDA |
+| Pandas & NumPy | Data manipulation |
+| Matplotlib & Seaborn | Data visualization |
+| MySQL | SQL analysis & business queries |
+| Power BI | Interactive dashboard |
+| DAX | Custom KPI measures |
 
-🔍 Analysis Performed
+## 🔍 Analysis Performed
 
+**Python**
+- Data cleaning and missing value handling.
+- Data type conversion and feature engineering.
+- Churn distribution and contract analysis.
+- Monthly charges and tenure analysis.
 
-Python (Google Colab)
+**MySQL**
+- Overall churn rate and revenue loss.
+- Churn analysis by contract and tenure.
+- Internet service and payment method analysis.
+- High-value at-risk customer identification using CTEs and window functions.
 
-The raw dataset was loaded and cleaned using Pandas. Data preparation included converting TotalCharges to numeric format (handling blank values for zero-tenure customers), encoding binary flags (Churn_Flag), and engineering business features (Tenure_Group and Total_Services).
-The exploratory analysis includes:
-• Overall churn distribution and class balance
-• Contract type vs. churn comparison
-• Monthly charges density distribution (Churned vs. Retained)
-• Tenure distribution and outlier analysis across customer segments
+**Power BI**
+- Interactive dashboard with custom DAX measures.
+- KPI cards and customer segmentation.
+- Churn and revenue loss analysis.
+- High-value at-risk customer retention list.
 
-SQL (MySQL)
+## 📈 Dashboard Preview
 
-MySQL was used to structure the cleaned dataset and perform analytical queries:
-• Overall churn rate and monthly recurring revenue (MRR) loss calculation
-• Churn rate segmentation by contract type and tenure cohort
-• Internet service and tech support impact analysis
-• Payment method and paperless billing risk evaluation
-• High-value at-risk customer identification using CTEs and window functions (NTILE, RANK)
-
-Power BI
-
-An interactive dashboard was created using custom DAX measures to visualize:
-• Total Customers (7,043), Churned Customers (1,869), Churn Rate (26.54%), and Monthly Revenue Lost ($139.13K)
-• Churn Rate % by Contract Type
-• Total Customers & Churn across Tenure Groups
-• Monthly Revenue Lost by Internet Service
-• Churn Rate % by Payment Method
-• Actionable High-Value At-Risk Customer Retention List
-
-📊 Power BI Dashboard
-
-Dashboard Preview
 ![Telecom Churn Dashboard](images/telecom_churn_dashboard.png)
 
-💡 Key Business Insights
+## 💡 Key Business Insights
 
-• Overall Churn & Revenue Impact: 26.54% of customers churned (1,869 users), resulting in $139.13K in lost monthly recurring revenue.
-• Contract Type Risk: Month-to-month subscribers churn at 42.71%, compared to just 11.27% for 1-year and 2.83% for 2-year contracts.
-• Internet Service Revenue Loss: Fiber optic users account for 82.2% ($114.4K) of total lost monthly revenue despite higher monthly charges.
-• Payment Method Friction: Customers paying via Electronic check have the highest churn rate at 45.29%, significantly higher than automatic bank transfer (16.71%) or credit card (15.24%).
-• Early-Tenure Vulnerability: Customers in their first 0–1 year represent the highest churn risk group before long-term loyalty stabilizes.
+| Metric | Result |
+|---|---:|
+| Total Customers | 7,043 |
+| Churned Customers | 1,869 |
+| Churn Rate | 26.54% |
+| Monthly Revenue Lost | $139.13K |
 
-🚀 Actionable Recommendations
+**Key Findings:**
 
-1. Contract Upgrade Incentives: Offer targeted 10–15% loyalty discounts or complimentary security add-ons to migrate high-spend Month-to-month Fiber optic users onto 1-year contracts.
-2. Auto-Pay Adoption Campaign: Provide a small recurring bill credit to encourage Electronic check users to switch to automatic bank transfer or credit card payments.
-3. First-Year Onboarding & Tech Support: Proactively bundle Tech Support and run 90-day onboarding check-ins for new Fiber optic subscribers during their first 12 months.
+- **Contract Risk:** Month-to-month customers have the highest churn rate (42.71%), compared to 11.27% for one-year and 2.83% for two-year contracts.
+- **Revenue Loss:** Fiber optic customers contribute approximately $114.4K (82.2%) of lost monthly revenue.
+- **Payment Method:** Electronic check users have the highest churn rate (45.29%).
+- **Tenure:** Customers in their first year are more vulnerable to churn.
 
-📝 Project Outcome
+## 🚀 Business Recommendations
 
-The project demonstrates an end-to-end data analytics workflow:
-Raw Data → Data Cleaning & Feature Engineering (Python) → Exploratory Analysis → SQL Querying (MySQL) → Interactive Power BI Dashboard
-It showcases how combining Python, SQL, and Power BI transforms raw customer subscription records into clear, revenue-focused retention strategies.
+1. **Contract Upgrades:** Offer targeted loyalty discounts to encourage month-to-month customers to switch to longer-term contracts.
+2. **Auto-Pay Adoption:** Incentivize electronic check users to switch to automatic payment methods.
+3. **Customer Retention:** Improve first-year onboarding and provide proactive technical support.
 
-📬 Connect With Me
+## 📌 Project Outcome
 
-• Shrishti Rana — Aspiring Data Analyst
-• 🔗 LinkedIn: https://www.linkedin.com/in/shrishti-rana-58517b2a7/
-• 💻 GitHub: https://github.com/ranashrishti3171-boop
+Successfully completed an end-to-end data analytics workflow:
 
-📌 Note
+**Raw Data → Python Data Cleaning → EDA → MySQL Analysis → Power BI Dashboard → Business Insights**
 
-This project is created for educational and portfolio purposes.
+Demonstrates practical skills in Python, SQL, Power BI, data visualization, KPI development, and business analysis.
+
+## 📬 Connect With Me
+
+- **LinkedIn:** [Shrishti Rana](https://www.linkedin.com/in/shrishti-rana-58517b2a7/)
+- **GitHub:** [ranashrishti3171-boop](https://github.com/ranashrishti3171-boop)
+
+---
+
+⭐ *If you find this project interesting, feel free to explore the repository!*
+
+*Note: This project is created for educational and portfolio purposes.*
