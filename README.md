@@ -78,7 +78,7 @@ telecom-customer-churn-analysis/
 
 ## 📈 Dashboard Preview
 
-![Telecom Churn Dashboard](images/telecom_churn_dashboard.png)
+![Telecom Churn Dashboard](images/telecom_churn_dashboard.jpeg)
 
 ## 💡 Key Business Insights
 
